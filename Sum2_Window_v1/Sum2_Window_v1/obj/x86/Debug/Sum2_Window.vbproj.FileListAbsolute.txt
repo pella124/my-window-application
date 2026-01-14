@@ -1,0 +1,9 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\bin\Debug\Sum2_Window.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\bin\Debug\Sum2_Window.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\bin\Debug\Sum2_Window.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.Form1.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\Sum2_Window\obj\x86\Debug\Sum2_Window.pdb
